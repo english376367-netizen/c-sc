@@ -1,0 +1,2154 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17375e">
+<title>Ôn tập HK1 Tiếng Anh 7 – Global Success</title>
+<style>
+:root{--navy:#17375e;--navy2:#254c7b;--blue:#1d5ca3;--muted:#617185;--line:#d8e0ea;--paper:#fff;--canvas:#f2f5f9;--green:#17834d;--greenbg:#e9f6ef;--red:#b72c36;--redbg:#fff0f0;--gold:#985d11;--goldbg:#fff8df}
+*{box-sizing:border-box}body{margin:0;background:var(--canvas);color:#182535;font-family:Arial,sans-serif;line-height:1.45}
+button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #77b7ff;outline-offset:2px}
+[hidden]{display:none!important}
+.topbar{background:var(--navy);color:white;padding:16px 20px;box-shadow:0 2px 8px #122a4823}.top-inner{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:18px;align-items:center}.brand{font-weight:700;font-size:clamp(17px,2.6vw,24px);line-height:1.25}.sub{font-size:12px;color:#dbe8f6;margin-top:4px}
+.top-score{font-size:14px;text-align:right;white-space:nowrap}.top-score strong{font-size:23px;display:block;font-variant-numeric:tabular-nums;line-height:1.1}.gate{max-width:440px;margin:clamp(30px,10vh,95px) auto 24px;padding:29px;background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:0 8px 30px #17375e12}.gate h1{font-size:25px;color:var(--navy);margin:0 0 7px}.gate p{color:var(--muted);font-size:14px;margin:0 0 22px}.label{font-size:14px;font-weight:700;display:block;margin-bottom:6px}.password{width:100%;font-size:19px;padding:12px;border:1px solid #adbed0;border-radius:8px;letter-spacing:4px}.primary{background:var(--navy);color:white;border:none;border-radius:8px;padding:11px 16px;font-weight:700}.primary:hover:not(:disabled){background:var(--navy2)}.gate .primary{width:100%;margin-top:13px;padding:13px}.error{color:var(--red);margin-top:8px;font-size:14px;font-weight:bold}.layout{max-width:1180px;margin:18px auto 30px;padding:0 16px}.part-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}.part-tab{display:flex;flex-direction:column;align-items:flex-start;border:1px solid var(--line);background:white;min-width:0;border-radius:10px;text-align:left;padding:12px 14px;line-height:1.3;color:var(--navy);font-weight:bold}.part-tab small{font-size:12px;font-weight:normal;color:var(--muted);margin-top:4px}.part-tab.active{background:var(--navy);color:white;border-color:var(--navy)}.part-tab.active small{color:#d8e6f6}.workspace{display:grid;grid-template-columns:minmax(0,1fr) 305px;gap:14px;align-items:start}.card,.side{background:white;border:1px solid var(--line);border-radius:13px;box-shadow:0 3px 15px #17375e09}.card{padding:22px 25px;min-width:0}.side{padding:16px}.question-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;flex-wrap:wrap}.counter{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.question-no{font-size:14px;font-weight:700;color:var(--navy);background:#eaf0f8;padding:6px 10px;border-radius:6px}.section-name{font-size:13px;color:var(--muted)}.nav{display:flex;gap:6px;flex-shrink:0}.nav button,.secondary{border:1px solid #bac8d8;border-radius:7px;padding:8px 12px;color:var(--navy);background:#fff;font-weight:700;font-size:13px}.nav button:last-child{background:var(--navy);color:#fff;border-color:var(--navy)}button:disabled{cursor:default;opacity:.45}.nav button:not(:disabled):hover,.secondary:hover{filter:brightness(.95)}.instruction{font-size:14px;color:#45566b;font-weight:bold;line-height:1.4;margin:0 0 11px}.context{white-space:pre-line;background:#edf3fa;border-radius:7px;padding:10px 12px;margin:0 0 12px;color:#274666;font-size:14px}.prompt{font-family:"Times New Roman",Georgia,serif;font-size:clamp(21px,3vw,27px);font-weight:600;line-height:1.45;margin:0 0 18px;white-space:pre-line;overflow-wrap:anywhere}.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.option{border:1px solid #c8d2df;background:#fff;border-radius:9px;display:flex;align-items:center;gap:10px;min-width:0;padding:12px;text-align:left;color:#162637;min-height:60px}.option:not(:disabled):hover{background:#f2f7fd;border-color:var(--blue)}.option:disabled{opacity:1}.option .letter{font-size:14px;flex-shrink:0;width:30px;height:30px;display:flex;align-items:center;justify-content:center;font-weight:700;border:1px solid #c8d2df;border-radius:6px;background:#f2f5f8;color:var(--navy)}.option .option-text{font-family:"Times New Roman",Georgia,serif;font-size:21px;line-height:1.28;overflow-wrap:anywhere}.option.good{border:2px solid var(--green);background:var(--greenbg);color:#0b6238;padding:11px}.option.good .letter{background:var(--green);color:white;border-color:var(--green)}.option.bad{border:2px solid var(--red);background:var(--redbg);color:#95262b;padding:11px}.option.bad .letter{background:var(--red);color:white;border-color:var(--red)}.option.dim{background:#f7f8fa;color:#6b7785}.option u{text-underline-offset:4px;text-decoration-thickness:1.5px}
+.feedback{margin-top:17px;border:1px solid var(--line);border-radius:10px;overflow:hidden}.feedback-title{font-weight:700;padding:10px 13px;font-size:15px}.feedback-title.good{background:var(--greenbg);color:#116a3f}.feedback-title.bad{background:var(--redbg);color:#a42b31}.feedback-body{padding:13px 14px;font-size:15px}.feedback-body p{margin:0 0 10px}.feedback-body p:last-child{margin-bottom:0}.feedback-body strong{color:var(--navy)}.notice{border-left:3px solid #d6a33b;padding:9px 10px;background:var(--goldbg);color:#704a0e;font-size:14px}.scoreline{display:flex;justify-content:space-between;gap:6px;align-items:baseline}.scoreline h2{font-size:16px;margin:0;color:var(--navy)}.scoreline strong{font-size:22px;color:var(--navy)}.progress{height:8px;border-radius:8px;overflow:hidden;background:#e6ecf3;margin:10px 0 9px}.progress>div{height:100%;background:#2b72b5;width:0%;transition:width .2s}.metrics{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;font-size:12px;color:var(--muted)}.metrics b{color:#1f3045}.palette-head{display:flex;justify-content:space-between;align-items:center;margin:17px 0 10px;gap:8px}.palette-head strong{font-size:14px}.palette-head .secondary{padding:5px 8px;font-size:12px}.palette{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.num{background:#f5f7fa;color:#34475b;border:1px solid #d5ddea;border-radius:6px;font-size:13px;font-weight:700;height:35px;min-width:0;padding:0}.num.correct{background:var(--greenbg);color:#15693e;border-color:#90caac}.num.wrong{background:var(--redbg);color:#a83039;border-color:#e7a9af}.num.current{outline:2px solid var(--blue);outline-offset:-1px;border-color:var(--blue);box-shadow:0 0 0 1px #fff inset}.legend{display:flex;gap:10px;flex-wrap:wrap;font-size:11px;color:#64738a;margin-top:10px}.legend span{display:flex;align-items:center;gap:4px}.dot{height:9px;width:9px;border-radius:3px;background:#e6ecf3;display:inline-block}.dot.ok{background:#82c39d}.dot.no{background:#e7a0a6}.overall{border-top:1px solid var(--line);margin-top:15px;padding-top:12px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:8px}.overall b{color:var(--navy)}.done{border-radius:7px;background:#e9f6ef;padding:10px;color:#15693e;font-weight:700;font-size:13px;margin-top:12px}.foot{max-width:1180px;padding:0 16px;margin:0 auto 24px;color:#748295;text-align:center;font-size:12px}
+ .part-actions{display:flex;gap:7px;justify-content:space-between;margin:11px 0 0;flex-wrap:wrap}.part-actions .secondary{font-size:12px;padding:6px 9px}.reset-btn{color:#ac2531!important;border-color:#e5a2a9!important;background:#fff6f6!important}.reset-btn:hover{background:#ffebeb!important}.reset-btn:disabled{opacity:.45}.reset-dialog-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:18px;flex-wrap:wrap}.reset-confirm{background:#b72c36;color:white;border:none;padding:10px 14px;border-radius:8px;font-weight:bold}.reset-confirm:hover{background:#9c2330}dialog{border:1px solid var(--line);border-radius:13px;width:min(620px,94vw);padding:20px;color:#26374a;max-height:85vh;overflow:auto}dialog::backdrop{background:#152a4780}.dialog-head{display:flex;justify-content:space-between;align-items:center;gap:10px;position:sticky;top:-20px;background:white;padding:10px 0}.dialog-head h2{font-size:19px;margin:0;color:var(--navy)}dialog h3{font-size:16px;color:var(--navy)}dialog ul{padding-left:22px;margin:8px 0}dialog li{margin:6px 0}
+@media(max-width:780px){.workspace{grid-template-columns:1fr}.card{padding:17px}.side{order:-1;padding:12px}.palette-head{margin:9px 0 6px}.palette{display:flex;overflow-x:auto;scrollbar-width:thin;padding:3px 2px 7px;gap:5px;scroll-behavior:smooth}.num{width:32px;height:32px;flex:0 0 32px}.legend{margin-top:1px}.overall{display:none}.metrics{font-size:11px}.part-tabs{gap:6px;margin-bottom:10px}.part-tab{font-size:13px;padding:9px 10px}.part-tab small{font-size:11px}.layout{padding:0 10px;margin:11px auto 20px}.topbar{padding:12px}.top-score{font-size:12px}.top-score strong{font-size:19px}.brand{font-size:17px}.question-bar{margin-bottom:9px}.nav{margin-left:auto}.nav button{padding:9px 10px}.option .option-text{font-size:20px}.gate{margin:25px 15px}.feedback-body{font-size:14px}}
+@media(max-width:460px){.options{grid-template-columns:1fr}.option{min-height:51px;padding:10px}.option.good,.option.bad{padding:9px}.question-bar{gap:6px}.counter{gap:5px}.section-name{font-size:12px}.question-no{font-size:12px;padding:5px 7px}.card{padding:14px}.prompt{font-size:22px}.top-inner{gap:5px}.legend{display:none}.feedback-body{padding:10px}.option .option-text{font-size:20px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+ 
+.wordbank .option{min-height:52px}
+.wordbank .option .option-text{font-size:20px}
+.prompt u{text-underline-offset:4px;text-decoration-thickness:1.5px}
+@media(max-width:460px){.options.wordbank{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.wordbank .option{min-height:52px;padding:8px;gap:6px}.wordbank .option.good,.wordbank .option.bad{padding:7px}.wordbank .option .letter{width:25px;height:25px;font-size:12px}.wordbank .option .option-text{font-size:17px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="top-inner"><div><div class="brand">ÔN TẬP HK1 – TIẾNG ANH 7</div><div class="sub">Global Success · Unit 1–6</div></div><div class="top-score" id="topScore" hidden><strong id="totalScore">0,00 / 10</strong><span id="totalCount">0/91 câu đúng</span></div></div></header>
+<section id="gate" class="gate"><h1>Vào làm bài</h1><p>Đề ôn tập gồm 2 phần, 91 câu. Mỗi câu chỉ được chọn đáp án một lần.</p><form id="loginForm"><label for="password" class="label">Mật khẩu</label><input type="password" id="password" class="password" required inputmode="numeric" autocomplete="off" placeholder="Nhập mật khẩu"><button type="submit" class="primary">Bắt đầu làm bài</button><div id="loginError" class="error" role="alert" hidden>Mật khẩu chưa đúng. Vui lòng thử lại.</div></form></section>
+<main id="app" class="layout" hidden>
+<nav class="part-tabs" aria-label="Chọn phần bài tập">
+<button type="button" id="part0" class="part-tab" data-part="0">PHẦN 1 · Từ vựng và Ngữ âm<small id="progress0">0/45 câu đã làm</small></button>
+<button type="button" id="part1" class="part-tab" data-part="1">PHẦN 2 · Ngữ pháp<small id="progress1">0/46 câu đã làm</small></button>
+</nav>
+<div class="workspace">
+<section class="card" id="questionCard" aria-label="Câu hỏi">
+<div class="question-bar"><div class="counter"><span class="question-no" id="questionNo"></span><span class="section-name" id="sectionName"></span></div><div class="nav"><button id="prev" type="button" aria-label="Câu trước">‹ Trước</button><button id="next" type="button" aria-label="Câu tiếp theo">Next ›</button></div></div>
+<p class="instruction" id="instruction"></p>
+<div id="context" class="context" hidden></div>
+<h1 class="prompt" id="prompt"></h1>
+<div id="options" class="options" role="group" aria-label="Chọn đáp án"></div>
+<section id="feedback" class="feedback" aria-live="polite" hidden>
+<div id="feedbackTitle" class="feedback-title"></div>
+<div class="feedback-body">
+<p><strong>Đáp án:</strong> <span id="correctAnswer"></span></p>
+<p><strong>Giải thích:</strong> <span id="explanation"></span></p>
+<p><strong id="translationLabel">Dịch cả câu:</strong> <span id="translation"></span></p>
+<div class="notice" id="notice" hidden></div>
+</div></section>
+</section>
+<aside class="side" aria-label="Tiến độ và chọn câu">
+<div class="scoreline"><h2>Điểm phần này</h2><strong id="partScore">0,00 / 10</strong></div>
+<div class="progress" role="progressbar" aria-label="Tiến độ" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progressBar"></div></div>
+<div class="metrics"><span>Đã làm <b id="attempted"></b></span><span>Đúng <b id="correctCount"></b></span><span>Sai <b id="wrongCount"></b></span></div>
+<div class="part-actions"><button type="button" class="secondary reset-btn" id="resetPart">↻ Reset phần 1</button><button type="button" class="secondary" id="reviewButton">Nội dung ôn tập</button></div>
+<div class="palette-head"><strong>Chọn câu hỏi</strong></div>
+<div class="palette" id="palette"></div>
+<div class="legend"><span><i class="dot"></i> Chưa làm</span><span><i class="dot ok"></i> Đúng</span><span><i class="dot no"></i> Sai</span></div>
+<div id="done" class="done" hidden></div>
+<div class="overall"><span>Toàn bài</span><b id="overall"></b></div>
+</aside>
+</div>
+</main>
+<div class="foot">Nội dung theo đề cương Loigiaihay.com. Chấm theo đáp án gốc; các mục đáp án thiếu hoặc không khớp được ghi chú sau khi chọn.</div>
+<dialog id="reviewDialog"><div class="dialog-head"><h2>Nội dung ôn tập</h2><button type="button" class="secondary" id="closeReview">Đóng ×</button></div><div id="reviewContent"></div></dialog>
+<dialog id="resetDialog" aria-labelledby="resetTitle"><div class="dialog-head"><h2 id="resetTitle">Reset phần này?</h2></div><p id="resetMessage">Toàn bộ câu trả lời và điểm của phần này sẽ bị xóa. Phần còn lại được giữ nguyên.</p><div class="reset-dialog-actions"><button type="button" class="secondary" id="cancelReset">Hủy</button><button type="button" class="reset-confirm" id="confirmReset">Reset và làm lại</button></div></dialog>
+<script>
+"use strict";
+const PARTS=[
+  [
+    {
+      "section": "Unit 1 · Từ vựng",
+      "original": 1,
+      "prompt": "My dad has a big bookshelf because he loves _________ old books.",
+      "options": [
+        "going",
+        "playing",
+        "collecting",
+        "doing",
+        "making"
+      ],
+      "correct": 2,
+      "accepted": [
+        2
+      ],
+      "explain": "love + V-ing = yêu thích làm gì. collect old books = sưu tầm sách cũ.",
+      "vi": "Bố tôi có một giá sách lớn vì ông rất thích sưu tầm sách cũ.",
+      "notice": "",
+      "context": "Động từ cho sẵn: go · play · collect · do · make",
+      "instruction": "Complete the sentence using the -ing form of a verb from the box.",
+      "markup": false
+    },
+    {
+      "section": "Unit 1 · Từ vựng",
+      "original": 2,
+      "prompt": "My sister likes _________ camping at the weekend.",
+      "options": [
+        "going",
+        "playing",
+        "collecting",
+        "doing",
+        "making"
+      ],
+      "correct": 0,
+      "accepted": [
+        0
+      ],
+      "explain": "go camping = đi cắm trại. Sau likes dùng going (dạng V-ing).",
+      "vi": "Chị/em gái tôi thích đi cắm trại vào cuối tuần.",
+      "notice": "",
+      "context": "Động từ cho sẵn: go · play · collect · do · make",
+      "instruction": "Complete the sentence using the -ing form of a verb from the box.",
+      "markup": false
+    },
+    {
+      "section": "Unit 1 · Từ vựng",
+      "original": 3,
+      "prompt": "My best friend hates ___________ computer games.",
+      "options": [
+        "going",
+        "playing",
+        "collecting",
+        "doing",
+        "making"
+      ],
+      "correct": 1,
+      "accepted": [
+        1
+      ],
+      "explain": "hate + V-ing = ghét làm gì. play computer games = chơi trò chơi máy tính.",
+      "vi": "Bạn thân nhất của tôi ghét chơi trò chơi máy tính.",
+      "notice": "",
+      "context": "Động từ cho sẵn: go · play · collect · do · make",
+      "instruction": "Complete the sentence using the -ing form of a verb from the box.",
+      "markup": false
+    },
+    {
+      "section": "Unit 1 · Từ vựng",
+      "original": 4,
+      "prompt": "Does your brother like ________ models?",
+      "options": [
+        "going",
+        "playing",
+        "collecting",
+        "doing",
+        "making"
+      ],
+      "correct": 4,
+      "accepted": [
+        4
+      ],
+      "explain": "make models = làm mô hình. Sau like có thể dùng V-ing; đề yêu cầu dạng -ing.",
+      "vi": "Anh/em trai bạn có thích làm mô hình không?",
+      "notice": "",
+      "context": "Động từ cho sẵn: go · play · collect · do · make",
+      "instruction": "Complete the sentence using the -ing form of a verb from the box.",
+      "markup": false
+    },
+    {
+      "section": "Unit 1 · Từ vựng",
+      "original": 5,
+      "prompt": "My mum enjoys _______ yoga every day to keep fit.",
+      "options": [
+        "going",
+        "playing",
+        "collecting",
+        "doing",
+        "making"
+      ],
+      "correct": 3,
+      "accepted": [
+        3
+      ],
+      "explain": "enjoy + V-ing; do yoga = tập yoga; keep fit = giữ cơ thể khỏe mạnh.",
+      "vi": "Mẹ tôi thích tập yoga mỗi ngày để giữ gìn sức khỏe.",
+      "notice": "",
+      "context": "Động từ cho sẵn: go · play · collect · do · make",
+      "instruction": "Complete the sentence using the -ing form of a verb from the box.",
+      "markup": false
+    },
+    {
+      "section": "Unit 2 · Từ vựng",
+      "original": 1,
+      "prompt": "Doing housework is a kind of exercise. It helps keep you _______.",
+      "options": [
+        "tofu",
+        "fit",
+        "chapped lips",
+        "weight",
+        "harms",
+        "bins"
+      ],
+      "correct": 1,
+      "accepted": [
+        1
+      ],
+      "explain": "keep + O + adjective: keep you fit = giúp bạn giữ cơ thể khỏe mạnh.",
+      "vi": "Làm việc nhà là một hình thức tập thể dục. Nó giúp bạn giữ cơ thể khỏe mạnh.",
+      "notice": "",
+      "context": "Từ cho sẵn: tofu · fit · chapped lips · weight · harms · bins",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 2 · Từ vựng",
+      "original": 2,
+      "prompt": "Some of a vegetarian's main foods are _______ and vegetables.",
+      "options": [
+        "tofu",
+        "fit",
+        "chapped lips",
+        "weight",
+        "harms",
+        "bins"
+      ],
+      "correct": 0,
+      "accepted": [
+        0
+      ],
+      "explain": "tofu = đậu phụ, một loại thực phẩm phù hợp trong ngữ cảnh ăn chay.",
+      "vi": "Một số thực phẩm chính của người ăn chay là đậu phụ và rau củ.",
+      "notice": "",
+      "context": "Từ cho sẵn: tofu · fit · chapped lips · weight · harms · bins",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 2 · Từ vựng",
+      "original": 3,
+      "prompt": "Physical activities like running help you lose _______.",
+      "options": [
+        "tofu",
+        "fit",
+        "chapped lips",
+        "weight",
+        "harms",
+        "bins"
+      ],
+      "correct": 3,
+      "accepted": [
+        3
+      ],
+      "explain": "lose weight = giảm cân. Đây là cụm từ cố định trong câu từ vựng.",
+      "vi": "Các hoạt động thể chất như chạy bộ giúp bạn giảm cân.",
+      "notice": "",
+      "context": "Từ cho sẵn: tofu · fit · chapped lips · weight · harms · bins",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 2 · Từ vựng",
+      "original": 4,
+      "prompt": "There should be more _______ in public places.",
+      "options": [
+        "tofu",
+        "fit",
+        "chapped lips",
+        "weight",
+        "harms",
+        "bins"
+      ],
+      "correct": 5,
+      "accepted": [
+        5
+      ],
+      "explain": "bins = thùng rác; public places = các địa điểm công cộng.",
+      "vi": "Nên có nhiều thùng rác hơn ở các nơi công cộng.",
+      "notice": "",
+      "context": "Từ cho sẵn: tofu · fit · chapped lips · weight · harms · bins",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 2 · Từ vựng",
+      "original": 5,
+      "prompt": "Reading in dim light _______ your eyes.",
+      "options": [
+        "tofu",
+        "fit",
+        "chapped lips",
+        "weight",
+        "harms",
+        "bins"
+      ],
+      "correct": 4,
+      "accepted": [
+        4
+      ],
+      "explain": "harm = gây hại; chủ ngữ Reading in dim light là một cụm V-ing số ít, nên dùng harms.",
+      "vi": "Đọc sách trong ánh sáng mờ gây hại cho mắt của bạn.",
+      "notice": "",
+      "context": "Từ cho sẵn: tofu · fit · chapped lips · weight · harms · bins",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 2 · Từ vựng",
+      "original": 6,
+      "prompt": "Cold weather causes _______ and skin.",
+      "options": [
+        "tofu",
+        "fit",
+        "chapped lips",
+        "weight",
+        "harms",
+        "bins"
+      ],
+      "correct": 2,
+      "accepted": [
+        2
+      ],
+      "explain": "chapped lips = môi nứt nẻ; chapped lips and skin = môi và da bị nứt nẻ.",
+      "vi": "Thời tiết lạnh khiến môi và da bị nứt nẻ.",
+      "notice": "",
+      "context": "Từ cho sẵn: tofu · fit · chapped lips · weight · harms · bins",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 3 · Từ vựng",
+      "original": 1,
+      "prompt": "They often _______ and give notebooks to poor children.",
+      "options": [
+        "plant trees",
+        "clean up dirty streets",
+        "donate food and clothes",
+        "recycle used bottles",
+        "help old people",
+        "exchange used paper for notebooks"
+      ],
+      "correct": 5,
+      "accepted": [
+        5
+      ],
+      "explain": "exchange A for B = đổi A lấy B; dùng giấy đã qua sử dụng đổi lấy vở.",
+      "vi": "Họ thường đổi giấy đã qua sử dụng lấy vở và tặng vở cho trẻ em nghèo.",
+      "notice": "",
+      "context": "Cụm từ cho sẵn: plant trees · clean up dirty streets · donate food and clothes · recycle used bottles · help old people · exchange used paper for notebooks",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 3 · Từ vựng",
+      "original": 2,
+      "prompt": "Every weekend, we come to _______ do the cooking. We also read to them.",
+      "options": [
+        "plant trees",
+        "clean up dirty streets",
+        "donate food and clothes",
+        "recycle used bottles",
+        "help old people",
+        "exchange used paper for notebooks"
+      ],
+      "correct": 4,
+      "accepted": [
+        4
+      ],
+      "explain": "help old people = giúp đỡ người cao tuổi. help + người + V nguyên mẫu: giúp ai làm gì.",
+      "vi": "Mỗi cuối tuần, chúng tôi đến giúp người cao tuổi nấu ăn. Chúng tôi cũng đọc sách cho họ nghe.",
+      "notice": "",
+      "context": "Cụm từ cho sẵn: plant trees · clean up dirty streets · donate food and clothes · recycle used bottles · help old people · exchange used paper for notebooks",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 3 · Từ vựng",
+      "original": 3,
+      "prompt": "The school encourages students to _______ They turn the plastic bottles into hundreds of pretty vases and toys.",
+      "options": [
+        "plant trees",
+        "clean up dirty streets",
+        "donate food and clothes",
+        "recycle used bottles",
+        "help old people",
+        "exchange used paper for notebooks"
+      ],
+      "correct": 3,
+      "accepted": [
+        3
+      ],
+      "explain": "recycle used bottles = tái chế chai đã dùng. encourage + O + to V = khuyến khích ai làm gì.",
+      "vi": "Nhà trường khuyến khích học sinh tái chế những chai đã qua sử dụng. Các em biến chai nhựa thành hàng trăm lọ hoa và đồ chơi xinh xắn.",
+      "notice": "",
+      "context": "Cụm từ cho sẵn: plant trees · clean up dirty streets · donate food and clothes · recycle used bottles · help old people · exchange used paper for notebooks",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 3 · Từ vựng",
+      "original": 4,
+      "prompt": "Our school's students _______ every weekend. The streets now look cleaner.",
+      "options": [
+        "plant trees",
+        "clean up dirty streets",
+        "donate food and clothes",
+        "recycle used bottles",
+        "help old people",
+        "exchange used paper for notebooks"
+      ],
+      "correct": 1,
+      "accepted": [
+        1
+      ],
+      "explain": "clean up dirty streets = dọn sạch các con đường bẩn.",
+      "vi": "Học sinh trường chúng tôi dọn sạch các con đường bẩn mỗi cuối tuần. Các con đường bây giờ trông sạch hơn.",
+      "notice": "",
+      "context": "Cụm từ cho sẵn: plant trees · clean up dirty streets · donate food and clothes · recycle used bottles · help old people · exchange used paper for notebooks",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 3 · Từ vựng",
+      "original": 5,
+      "prompt": "Our group often visits villages and _______ to the poor children there.",
+      "options": [
+        "plant trees",
+        "clean up dirty streets",
+        "donate food and clothes",
+        "recycle used bottles",
+        "help old people",
+        "exchange used paper for notebooks"
+      ],
+      "correct": 2,
+      "accepted": [
+        2
+      ],
+      "explain": "donate food and clothes to somebody = quyên góp thức ăn và quần áo cho ai.",
+      "vi": "Nhóm chúng tôi thường đến thăm các làng và quyên góp thức ăn, quần áo cho trẻ em nghèo ở đó.",
+      "notice": "",
+      "context": "Cụm từ cho sẵn: plant trees · clean up dirty streets · donate food and clothes · recycle used bottles · help old people · exchange used paper for notebooks",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 3 · Từ vựng",
+      "original": 6,
+      "prompt": "I work on the Green Neighbourhood project. We often _______ in our neighbourhood.",
+      "options": [
+        "plant trees",
+        "clean up dirty streets",
+        "donate food and clothes",
+        "recycle used bottles",
+        "help old people",
+        "exchange used paper for notebooks"
+      ],
+      "correct": 0,
+      "accepted": [
+        0
+      ],
+      "explain": "plant trees = trồng cây; phù hợp với dự án Khu phố Xanh.",
+      "vi": "Tôi tham gia dự án Khu phố Xanh. Chúng tôi thường trồng cây trong khu phố của mình.",
+      "notice": "",
+      "context": "Cụm từ cho sẵn: plant trees · clean up dirty streets · donate food and clothes · recycle used bottles · help old people · exchange used paper for notebooks",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 4 · Từ vựng",
+      "original": 1,
+      "prompt": "I’ve heard that the _______ in Pho Duc Chinh Street, Ho Chi Minh City is a very interesting one.",
+      "options": [
+        "musical instruments",
+        "prefer",
+        "artistic",
+        "art museum",
+        "folk music",
+        "rock music"
+      ],
+      "correct": 3,
+      "accepted": [
+        3
+      ],
+      "explain": "art museum = bảo tàng nghệ thuật; danh từ phù hợp với địa điểm ở một con phố.",
+      "vi": "Tôi nghe nói bảo tàng nghệ thuật trên đường Phó Đức Chính, Thành phố Hồ Chí Minh, là một nơi rất thú vị.",
+      "notice": "",
+      "context": "Từ và cụm từ cho sẵn: musical instruments · prefer · artistic · art museum · folk music · rock music",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 4 · Từ vựng",
+      "original": 2,
+      "prompt": "Many teenagers prefer _______ because it is lively and exciting.",
+      "options": [
+        "musical instruments",
+        "prefer",
+        "artistic",
+        "art museum",
+        "folk music",
+        "rock music"
+      ],
+      "correct": 5,
+      "accepted": [
+        5
+      ],
+      "explain": "rock music = nhạc rock; phù hợp với lively and exciting (sôi động và hào hứng).",
+      "vi": "Nhiều thanh thiếu niên thích nhạc rock hơn vì nó sôi động và thú vị.",
+      "notice": "",
+      "context": "Từ và cụm từ cho sẵn: musical instruments · prefer · artistic · art museum · folk music · rock music",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 4 · Từ vựng",
+      "original": 3,
+      "prompt": "- Do you like _______? – Yes, It’s traditional and emotional.",
+      "options": [
+        "musical instruments",
+        "prefer",
+        "artistic",
+        "art museum",
+        "folk music",
+        "rock music"
+      ],
+      "correct": 4,
+      "accepted": [
+        4
+      ],
+      "explain": "folk music = âm nhạc dân gian; traditional and emotional = truyền thống và giàu cảm xúc.",
+      "vi": "– Bạn có thích nhạc dân gian không? – Có. Nó mang tính truyền thống và giàu cảm xúc.",
+      "notice": "",
+      "context": "Từ và cụm từ cho sẵn: musical instruments · prefer · artistic · art museum · folk music · rock music",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 4 · Từ vựng",
+      "original": 4,
+      "prompt": "Which do you _______: watching pop music in person or live on TV?",
+      "options": [
+        "musical instruments",
+        "prefer",
+        "artistic",
+        "art museum",
+        "folk music",
+        "rock music"
+      ],
+      "correct": 1,
+      "accepted": [
+        1
+      ],
+      "explain": "prefer = thích hơn; dùng khi hỏi lựa chọn giữa hai điều.",
+      "vi": "Bạn thích xem nhạc pop trực tiếp tại nơi biểu diễn hay xem truyền hình trực tiếp hơn?",
+      "notice": "",
+      "context": "Từ và cụm từ cho sẵn: musical instruments · prefer · artistic · art museum · folk music · rock music",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 4 · Từ vựng",
+      "original": 5,
+      "prompt": "Traditional _______ of Viet Nam include the flute, the monochord (Dau Bau), the T’rung, drums, and others.",
+      "options": [
+        "musical instruments",
+        "prefer",
+        "artistic",
+        "art museum",
+        "folk music",
+        "rock music"
+      ],
+      "correct": 0,
+      "accepted": [
+        0
+      ],
+      "explain": "musical instruments = nhạc cụ; flute = sáo, monochord = đàn bầu, drums = trống.",
+      "vi": "Các nhạc cụ truyền thống của Việt Nam gồm sáo, đàn bầu, đàn T’rưng, trống và những nhạc cụ khác.",
+      "notice": "",
+      "context": "Từ và cụm từ cho sẵn: musical instruments · prefer · artistic · art museum · folk music · rock music",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 4 · Từ vựng",
+      "original": 6,
+      "prompt": "I’m not as _______ as my brother. He plays the guitar very well.",
+      "options": [
+        "musical instruments",
+        "prefer",
+        "artistic",
+        "art museum",
+        "folk music",
+        "rock music"
+      ],
+      "correct": 2,
+      "accepted": [
+        2
+      ],
+      "explain": "not as + adjective + as = không ... bằng. artistic = có năng khiếu nghệ thuật.",
+      "vi": "Tôi không có năng khiếu nghệ thuật bằng anh/em trai tôi. Cậu ấy chơi ghi-ta rất hay.",
+      "notice": "",
+      "context": "Từ và cụm từ cho sẵn: musical instruments · prefer · artistic · art museum · folk music · rock music",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 5 · Từ vựng",
+      "original": 1,
+      "prompt": "a tin of _______",
+      "options": [
+        "mineral water",
+        "soup",
+        "chocolate",
+        "beef",
+        "tuna",
+        "eggs"
+      ],
+      "correct": 4,
+      "accepted": [
+        4
+      ],
+      "explain": "a tin of tuna = một hộp cá ngừ; tin chỉ hộp kim loại.",
+      "vi": "Một hộp cá ngừ.",
+      "notice": "Chấm theo cặp ghép trong bảng đáp án gốc.",
+      "context": "Cột B: a. mineral water · b. soup · c. chocolate · d. beef · e. tuna · f. eggs",
+      "instruction": "Ghép cụm từ ở cột A với danh từ đúng ở cột B.",
+      "markup": false
+    },
+    {
+      "section": "Unit 5 · Từ vựng",
+      "original": 2,
+      "prompt": "a carton of _______",
+      "options": [
+        "mineral water",
+        "soup",
+        "chocolate",
+        "beef",
+        "tuna",
+        "eggs"
+      ],
+      "correct": 5,
+      "accepted": [
+        5
+      ],
+      "explain": "a carton of eggs = một hộp trứng; carton là hộp giấy đựng hàng.",
+      "vi": "Một hộp trứng.",
+      "notice": "Chấm theo cặp ghép trong bảng đáp án gốc.",
+      "context": "Cột B: a. mineral water · b. soup · c. chocolate · d. beef · e. tuna · f. eggs",
+      "instruction": "Ghép cụm từ ở cột A với danh từ đúng ở cột B.",
+      "markup": false
+    },
+    {
+      "section": "Unit 5 · Từ vựng",
+      "original": 3,
+      "prompt": "a slice of _______",
+      "options": [
+        "mineral water",
+        "soup",
+        "chocolate",
+        "beef",
+        "tuna",
+        "eggs"
+      ],
+      "correct": 3,
+      "accepted": [
+        3
+      ],
+      "explain": "a slice of beef = một lát thịt bò; slice chỉ lát mỏng.",
+      "vi": "Một lát thịt bò.",
+      "notice": "Chấm theo cặp ghép trong bảng đáp án gốc.",
+      "context": "Cột B: a. mineral water · b. soup · c. chocolate · d. beef · e. tuna · f. eggs",
+      "instruction": "Ghép cụm từ ở cột A với danh từ đúng ở cột B.",
+      "markup": false
+    },
+    {
+      "section": "Unit 5 · Từ vựng",
+      "original": 4,
+      "prompt": "a bowl of _______",
+      "options": [
+        "mineral water",
+        "soup",
+        "chocolate",
+        "beef",
+        "tuna",
+        "eggs"
+      ],
+      "correct": 1,
+      "accepted": [
+        1
+      ],
+      "explain": "a bowl of soup = một bát súp; bowl chỉ bát/tô.",
+      "vi": "Một bát súp.",
+      "notice": "Chấm theo cặp ghép trong bảng đáp án gốc.",
+      "context": "Cột B: a. mineral water · b. soup · c. chocolate · d. beef · e. tuna · f. eggs",
+      "instruction": "Ghép cụm từ ở cột A với danh từ đúng ở cột B.",
+      "markup": false
+    },
+    {
+      "section": "Unit 5 · Từ vựng",
+      "original": 5,
+      "prompt": "a bar of _______",
+      "options": [
+        "mineral water",
+        "soup",
+        "chocolate",
+        "beef",
+        "tuna",
+        "eggs"
+      ],
+      "correct": 2,
+      "accepted": [
+        2
+      ],
+      "explain": "a bar of chocolate = một thanh sô-cô-la.",
+      "vi": "Một thanh sô-cô-la.",
+      "notice": "Chấm theo cặp ghép trong bảng đáp án gốc.",
+      "context": "Cột B: a. mineral water · b. soup · c. chocolate · d. beef · e. tuna · f. eggs",
+      "instruction": "Ghép cụm từ ở cột A với danh từ đúng ở cột B.",
+      "markup": false
+    },
+    {
+      "section": "Unit 5 · Từ vựng",
+      "original": 6,
+      "prompt": "a bottle of _______",
+      "options": [
+        "mineral water",
+        "soup",
+        "chocolate",
+        "beef",
+        "tuna",
+        "eggs"
+      ],
+      "correct": 0,
+      "accepted": [
+        0
+      ],
+      "explain": "a bottle of mineral water = một chai nước khoáng.",
+      "vi": "Một chai nước khoáng.",
+      "notice": "Chấm theo cặp ghép trong bảng đáp án gốc.",
+      "context": "Cột B: a. mineral water · b. soup · c. chocolate · d. beef · e. tuna · f. eggs",
+      "instruction": "Ghép cụm từ ở cột A với danh từ đúng ở cột B.",
+      "markup": false
+    },
+    {
+      "section": "Unit 6 · Từ vựng",
+      "original": 1,
+      "prompt": "When you visit my school, you can see three modern _________.",
+      "options": [
+        "gifted students",
+        "school library",
+        "final examination",
+        "water the vegetables",
+        "computer rooms",
+        "lower secondary schools",
+        "school garden",
+        "pass an entrance exam"
+      ],
+      "correct": 4,
+      "accepted": [
+        4
+      ],
+      "explain": "computer rooms = các phòng máy tính; three + danh từ số nhiều.",
+      "vi": "Khi đến thăm trường tôi, bạn có thể thấy ba phòng máy tính hiện đại.",
+      "notice": "",
+      "context": "Cụm từ cho sẵn: gifted students · school library · final examination · water the vegetables · computer rooms · lower secondary schools · school garden · pass an entrance exam",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 6 · Từ vựng",
+      "original": 2,
+      "prompt": "Their school is one of the most famous _________ in the city.",
+      "options": [
+        "gifted students",
+        "school library",
+        "final examination",
+        "water the vegetables",
+        "computer rooms",
+        "lower secondary schools",
+        "school garden",
+        "pass an entrance exam"
+      ],
+      "correct": 5,
+      "accepted": [
+        5
+      ],
+      "explain": "lower secondary schools = các trường trung học cơ sở. one of the + so sánh nhất + danh từ số nhiều.",
+      "vi": "Trường của họ là một trong những trường trung học cơ sở nổi tiếng nhất thành phố.",
+      "notice": "",
+      "context": "Cụm từ cho sẵn: gifted students · school library · final examination · water the vegetables · computer rooms · lower secondary schools · school garden · pass an entrance exam",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 6 · Từ vựng",
+      "original": 3,
+      "prompt": "We can borrow books and magazines from the _________.",
+      "options": [
+        "gifted students",
+        "school library",
+        "final examination",
+        "water the vegetables",
+        "computer rooms",
+        "lower secondary schools",
+        "school garden",
+        "pass an entrance exam"
+      ],
+      "correct": 1,
+      "accepted": [
+        1
+      ],
+      "explain": "school library = thư viện trường; borrow from = mượn từ.",
+      "vi": "Chúng tôi có thể mượn sách và tạp chí từ thư viện trường.",
+      "notice": "",
+      "context": "Cụm từ cho sẵn: gifted students · school library · final examination · water the vegetables · computer rooms · lower secondary schools · school garden · pass an entrance exam",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 6 · Từ vựng",
+      "original": 4,
+      "prompt": "If you want to study at this school, you have to _________.",
+      "options": [
+        "gifted students",
+        "school library",
+        "final examination",
+        "water the vegetables",
+        "computer rooms",
+        "lower secondary schools",
+        "school garden",
+        "pass an entrance exam"
+      ],
+      "correct": 7,
+      "accepted": [
+        7
+      ],
+      "explain": "pass an entrance exam = vượt qua kỳ thi tuyển sinh; have to + V nguyên mẫu.",
+      "vi": "Nếu muốn học ở trường này, bạn phải vượt qua kỳ thi tuyển sinh.",
+      "notice": "",
+      "context": "Cụm từ cho sẵn: gifted students · school library · final examination · water the vegetables · computer rooms · lower secondary schools · school garden · pass an entrance exam",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 6 · Từ vựng",
+      "original": 5,
+      "prompt": "Tran Phu Lower Secondary School is for _________ in the province.",
+      "options": [
+        "gifted students",
+        "school library",
+        "final examination",
+        "water the vegetables",
+        "computer rooms",
+        "lower secondary schools",
+        "school garden",
+        "pass an entrance exam"
+      ],
+      "correct": 0,
+      "accepted": [
+        0
+      ],
+      "explain": "gifted students = học sinh có năng khiếu; for + danh từ/cụm danh từ.",
+      "vi": "Trường THCS Trần Phú dành cho học sinh có năng khiếu trong tỉnh.",
+      "notice": "",
+      "context": "Cụm từ cho sẵn: gifted students · school library · final examination · water the vegetables · computer rooms · lower secondary schools · school garden · pass an entrance exam",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Unit 6 · Từ vựng",
+      "original": 6,
+      "prompt": "When does the _________ take place?",
+      "options": [
+        "gifted students",
+        "school library",
+        "final examination",
+        "water the vegetables",
+        "computer rooms",
+        "lower secondary schools",
+        "school garden",
+        "pass an entrance exam"
+      ],
+      "correct": 2,
+      "accepted": [
+        2
+      ],
+      "explain": "final examination = kỳ thi cuối kỳ; take place = diễn ra.",
+      "vi": "Kỳ thi cuối kỳ diễn ra khi nào?",
+      "notice": "",
+      "context": "Cụm từ cho sẵn: gifted students · school library · final examination · water the vegetables · computer rooms · lower secondary schools · school garden · pass an entrance exam",
+      "instruction": "Chọn từ hoặc cụm từ đúng trong khung.",
+      "markup": false
+    },
+    {
+      "section": "Ngữ âm · Phát âm",
+      "original": 1,
+      "prompt": "Find the word which has a different sound in the underlined part.",
+      "options": [
+        "orph<u>a</u>nage",
+        "p<u>a</u>tient",
+        "<u>a</u>gree",
+        "<u>a</u>bout"
+      ],
+      "correct": 1,
+      "accepted": [
+        1
+      ],
+      "explain": "patient có /eɪ/; phần a gạch chân của orphanage, agree, about có /ə/.",
+      "vi": "orphanage = trại trẻ mồ côi; patient = bệnh nhân/kiên nhẫn; agree = đồng ý; about = về/khoảng.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn từ có phần gạch chân phát âm khác.",
+      "markup": false
+    },
+    {
+      "section": "Ngữ âm · Phát âm",
+      "original": 2,
+      "prompt": "Find the word which has a different sound in the underlined part.",
+      "options": [
+        "v<u>e</u>rb",
+        "h<u>e</u>rb",
+        "nev<u>e</u>r",
+        "p<u>e</u>rson"
+      ],
+      "correct": 2,
+      "accepted": [
+        2
+      ],
+      "explain": "never có /ə/ ở âm tiết cuối; verb, herb, person có /ɜː/ theo Anh-Anh.",
+      "vi": "verb = động từ; herb = thảo dược; never = không bao giờ; person = người.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn từ có phần gạch chân phát âm khác.",
+      "markup": false
+    },
+    {
+      "section": "Ngữ âm · Phát âm",
+      "original": 3,
+      "prompt": "Find the word which has a different sound in the underlined part.",
+      "options": [
+        "lea<u>f</u>",
+        "<u>f</u>avourite",
+        "<u>f</u>arm",
+        "o<u>f</u>"
+      ],
+      "correct": 3,
+      "accepted": [
+        3
+      ],
+      "explain": "f trong of đọc /v/; leaf, favourite, farm có /f/.",
+      "vi": "leaf = lá; favourite = yêu thích nhất; farm = nông trại; of = của.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn từ có phần gạch chân phát âm khác.",
+      "markup": false
+    },
+    {
+      "section": "Ngữ âm · Phát âm",
+      "original": 4,
+      "prompt": "Find the word which has a different sound in the underlined part.",
+      "options": [
+        "decid<u>ed</u>",
+        "work<u>ed</u>",
+        "watch<u>ed</u>",
+        "clapp<u>ed</u>"
+      ],
+      "correct": 0,
+      "accepted": [
+        0
+      ],
+      "explain": "-ed sau /d/ hoặc /t/ đọc /ɪd/ (decided); sau âm vô thanh /k/, /tʃ/, /p/ đọc /t/.",
+      "vi": "decided = đã quyết định; worked = đã làm việc; watched = đã xem; clapped = đã vỗ tay.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn từ có phần gạch chân phát âm khác.",
+      "markup": false
+    },
+    {
+      "section": "Ngữ âm · Phát âm",
+      "original": 5,
+      "prompt": "Find the word which has a different sound in the underlined part.",
+      "options": [
+        "listen<u>ed</u>",
+        "litter<u>ed</u>",
+        "pick<u>ed</u>",
+        "exchang<u>ed</u>"
+      ],
+      "correct": 2,
+      "accepted": [
+        2
+      ],
+      "explain": "picked có đuôi -ed đọc /t/ sau /k/; listened, littered, exchanged có /d/.",
+      "vi": "listened = đã nghe; littered = đã xả rác; picked = đã nhặt/hái; exchanged = đã trao đổi.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn từ có phần gạch chân phát âm khác.",
+      "markup": false
+    },
+    {
+      "section": "Ngữ âm · Phát âm",
+      "original": 6,
+      "prompt": "Find the word which has a different sound in the underlined part.",
+      "options": [
+        "trea<u>s</u>ure",
+        "occa<u>s</u>ion",
+        "televi<u>s</u>ion",
+        "<u>s</u>urely"
+      ],
+      "correct": 3,
+      "accepted": [
+        3
+      ],
+      "explain": "surely có âm /ʃ/; treasure, occasion, television có /ʒ/.",
+      "vi": "treasure = kho báu; occasion = dịp; television = truyền hình; surely = chắc chắn.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn từ có phần gạch chân phát âm khác.",
+      "markup": false
+    },
+    {
+      "section": "Ngữ âm · Phát âm",
+      "original": 7,
+      "prompt": "Find the word which has a different sound in the underlined part.",
+      "options": [
+        "kit<u>ch</u>en",
+        "<u>ch</u>arity",
+        "ma<u>ch</u>ine",
+        "sandwi<u>ch</u>"
+      ],
+      "correct": 2,
+      "accepted": [
+        2
+      ],
+      "explain": "ch trong machine đọc /ʃ/; kitchen, charity và sandwich thường đọc /tʃ/.",
+      "vi": "kitchen = nhà bếp; charity = tổ chức từ thiện/lòng từ thiện; machine = máy móc; sandwich = bánh mì kẹp.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn từ có phần gạch chân phát âm khác.",
+      "markup": false
+    },
+    {
+      "section": "Ngữ âm · Phát âm",
+      "original": 8,
+      "prompt": "Find the word which has a different sound in the underlined part.",
+      "options": [
+        "fra<u>g</u>ile",
+        "photo<u>g</u>raph",
+        "arran<u>g</u>ing",
+        "ve<u>g</u>etable"
+      ],
+      "correct": 1,
+      "accepted": [
+        1
+      ],
+      "explain": "g trong photograph đọc /ɡ/; fragile, arranging, vegetable có /dʒ/.",
+      "vi": "fragile = dễ vỡ; photograph = ảnh; arranging = đang sắp xếp; vegetable = rau củ.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn từ có phần gạch chân phát âm khác.",
+      "markup": false
+    },
+    {
+      "section": "Ngữ âm · Phát âm",
+      "original": 9,
+      "prompt": "Find the word which has a different sound in the underlined part.",
+      "options": [
+        "t<u>or</u>ch",
+        "f<u>or</u>get",
+        "inf<u>or</u>m",
+        "t<u>or</u>n"
+      ],
+      "correct": 1,
+      "accepted": [
+        1
+      ],
+      "explain": "or trong forget đọc /ə/ theo Anh-Anh; torch, inform, torn có /ɔː/.",
+      "vi": "torch = đèn pin; forget = quên; inform = thông báo; torn = bị rách.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn từ có phần gạch chân phát âm khác.",
+      "markup": false
+    },
+    {
+      "section": "Ngữ âm · Phát âm",
+      "original": 10,
+      "prompt": "Find the word which has a different sound in the underlined part.",
+      "options": [
+        "c<u>o</u>ntrol",
+        "b<u>o</u>ttle",
+        "v<u>o</u>lunteer",
+        "c<u>o</u>ncentrate"
+      ],
+      "correct": 0,
+      "accepted": [
+        0
+      ],
+      "explain": "o đầu trong control đọc /ə/; bottle, volunteer, concentrate có /ɒ/ theo Anh-Anh.",
+      "vi": "control = kiểm soát; bottle = chai; volunteer = tình nguyện viên; concentrate = tập trung.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn từ có phần gạch chân phát âm khác.",
+      "markup": false
+    }
+  ],
+  [
+    {
+      "section": "Exercise 1 · Ngữ pháp",
+      "original": 1,
+      "prompt": "When water _______, it _______ from a liquid to a gas.",
+      "options": [
+        "boil; changes",
+        "boils; change",
+        "boils; changes"
+      ],
+      "correct": 2,
+      "accepted": [
+        2
+      ],
+      "explain": "Hiện tại đơn diễn tả sự thật hiển nhiên. Water và it đều số ít → boils, changes.",
+      "vi": "Khi nước sôi, nó chuyển từ thể lỏng sang thể khí.",
+      "notice": "",
+      "context": "",
+      "instruction": "Choose the correct answer.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 1 · Ngữ pháp",
+      "original": 2,
+      "prompt": "My father __________ his hobby with me. He teaches me how to grow and take care of the flowers in our garden on Sundays.",
+      "options": [
+        "share",
+        "shares",
+        "sharing"
+      ],
+      "correct": 1,
+      "accepted": [
+        1
+      ],
+      "explain": "My father là chủ ngữ ngôi thứ ba số ít, động từ hiện tại đơn thêm -s: shares.",
+      "vi": "Bố tôi chia sẻ sở thích với tôi. Ông dạy tôi cách trồng và chăm sóc hoa trong vườn vào các ngày Chủ nhật.",
+      "notice": "",
+      "context": "",
+      "instruction": "Choose the correct answer.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 1 · Ngữ pháp",
+      "original": 3,
+      "prompt": "_______ your mother _______ doing yoga?",
+      "options": [
+        "Do; enjoy",
+        "Does; enjoys",
+        "Does; enjoy"
+      ],
+      "correct": 2,
+      "accepted": [
+        2
+      ],
+      "explain": "Câu hỏi hiện tại đơn với chủ ngữ số ít: Does + S + V nguyên mẫu? Enjoy + V-ing.",
+      "vi": "Mẹ bạn có thích tập yoga không?",
+      "notice": "",
+      "context": "",
+      "instruction": "Choose the correct answer.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 1 · Ngữ pháp",
+      "original": 4,
+      "prompt": "My cooking lesson _______ at 9 a.m. every Saturday.",
+      "options": [
+        "starts",
+        "start",
+        "is starting"
+      ],
+      "correct": 0,
+      "accepted": [
+        0
+      ],
+      "explain": "Every Saturday chỉ lịch trình lặp lại. Lesson số ít → starts.",
+      "vi": "Buổi học nấu ăn của tôi bắt đầu lúc 9 giờ sáng mỗi thứ Bảy.",
+      "notice": "",
+      "context": "",
+      "instruction": "Choose the correct answer.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 1 · Ngữ pháp",
+      "original": 5,
+      "prompt": "My parents ___________ jogging every day. They only do it three times a week.",
+      "options": [
+        "go",
+        "don't go",
+        "doesn't go"
+      ],
+      "correct": 1,
+      "accepted": [
+        1
+      ],
+      "explain": "My parents số nhiều dùng don’t + động từ nguyên mẫu. They only do it three times a week cho thấy không chạy bộ hằng ngày.",
+      "vi": "Bố mẹ tôi không chạy bộ mỗi ngày. Họ chỉ chạy ba lần mỗi tuần.",
+      "notice": "",
+      "context": "",
+      "instruction": "Choose the correct answer.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 2 · Ngữ pháp",
+      "original": 1,
+      "prompt": "My cousin, Mi, (1. love) ______ cooking.",
+      "options": [
+        "love",
+        "loves",
+        "is love",
+        "loving"
+      ],
+      "correct": 1,
+      "accepted": [
+        1
+      ],
+      "explain": "Mi là chủ ngữ số ít; love diễn tả sở thích, hiện tại đơn dùng loves.",
+      "vi": "Chị/em họ tôi, Mi, thích nấu ăn.",
+      "notice": "",
+      "context": "Fill in each blank with the correct form of the verb. Use the present simple or present continuous.",
+      "instruction": "Chọn dạng động từ cho chỗ trống (1).",
+      "markup": false
+    },
+    {
+      "section": "Exercise 2 · Ngữ pháp",
+      "original": 2,
+      "prompt": "She (2. not go) ______ to any cooking class.",
+      "options": [
+        "doesn’t go",
+        "don’t go",
+        "doesn’t goes",
+        "is not go"
+      ],
+      "correct": 0,
+      "accepted": [
+        0
+      ],
+      "explain": "She + doesn’t + V nguyên mẫu.",
+      "vi": "Cô ấy không tham gia lớp học nấu ăn nào.",
+      "notice": "",
+      "context": "Fill in each blank with the correct form of the verb. Use the present simple or present continuous.",
+      "instruction": "Chọn dạng động từ cho chỗ trống (2).",
+      "markup": false
+    },
+    {
+      "section": "Exercise 2 · Ngữ pháp",
+      "original": 3,
+      "prompt": "She (3. learn) ________ to cook from her mum, and sometimes she (4. get) ______ recipes from the Internet.",
+      "options": [
+        "learn",
+        "learning",
+        "learned",
+        "learns"
+      ],
+      "correct": 3,
+      "accepted": [
+        3
+      ],
+      "explain": "Chủ ngữ she số ít ở hiện tại đơn nên learns.",
+      "vi": "Cô ấy học nấu ăn từ mẹ mình và đôi khi lấy công thức nấu ăn trên Internet.",
+      "notice": "",
+      "context": "Fill in each blank with the correct form of the verb. Use the present simple or present continuous.",
+      "instruction": "Chọn dạng động từ cho chỗ trống (3).",
+      "markup": false
+    },
+    {
+      "section": "Exercise 2 · Ngữ pháp",
+      "original": 4,
+      "prompt": "She (3. learn) ________ to cook from her mum, and sometimes she (4. get) ______ recipes from the Internet.",
+      "options": [
+        "get",
+        "getting",
+        "gets",
+        "got"
+      ],
+      "correct": 2,
+      "accepted": [
+        2
+      ],
+      "explain": "Sometimes chỉ thói quen. She + gets.",
+      "vi": "Cô ấy học nấu ăn từ mẹ mình và đôi khi lấy công thức nấu ăn trên Internet.",
+      "notice": "",
+      "context": "Fill in each blank with the correct form of the verb. Use the present simple or present continuous.",
+      "instruction": "Chọn dạng động từ cho chỗ trống (4).",
+      "markup": false
+    },
+    {
+      "section": "Exercise 2 · Ngữ pháp",
+      "original": 5,
+      "prompt": "She (5. share) ________ this hobby with her sister.",
+      "options": [
+        "share",
+        "shares",
+        "sharing",
+        "are sharing"
+      ],
+      "correct": 1,
+      "accepted": [
+        1
+      ],
+      "explain": "Hiện tại đơn, she + shares; share something with somebody = chia sẻ điều gì với ai.",
+      "vi": "Cô ấy chia sẻ sở thích này với chị/em gái.",
+      "notice": "",
+      "context": "Fill in each blank with the correct form of the verb. Use the present simple or present continuous.",
+      "instruction": "Chọn dạng động từ cho chỗ trống (5).",
+      "markup": false
+    },
+    {
+      "section": "Exercise 2 · Ngữ pháp",
+      "original": 6,
+      "prompt": "I (6. enjoy) _______ cooking too, so Mi and I usually (7. make) _______ pizza together when we (8. meet) _______ at the weekend.",
+      "options": [
+        "enjoy",
+        "enjoys",
+        "am enjoy",
+        "enjoying"
+      ],
+      "correct": 0,
+      "accepted": [
+        0
+      ],
+      "explain": "I + enjoy (không thêm -s); enjoy + V-ing.",
+      "vi": "Tôi cũng thích nấu ăn, nên Mi và tôi thường làm pizza cùng nhau khi gặp nhau vào cuối tuần.",
+      "notice": "",
+      "context": "Fill in each blank with the correct form of the verb. Use the present simple or present continuous.",
+      "instruction": "Chọn dạng động từ cho chỗ trống (6).",
+      "markup": false
+    },
+    {
+      "section": "Exercise 2 · Ngữ pháp",
+      "original": 7,
+      "prompt": "I (6. enjoy) _______ cooking too, so Mi and I usually (7. make) _______ pizza together when we (8. meet) _______ at the weekend.",
+      "options": [
+        "makes",
+        "making",
+        "is making",
+        "make"
+      ],
+      "correct": 3,
+      "accepted": [
+        3
+      ],
+      "explain": "Usually chỉ thói quen; Mi and I là chủ ngữ số nhiều → make.",
+      "vi": "Tôi cũng thích nấu ăn, nên Mi và tôi thường làm pizza cùng nhau khi gặp nhau vào cuối tuần.",
+      "notice": "",
+      "context": "Fill in each blank with the correct form of the verb. Use the present simple or present continuous.",
+      "instruction": "Chọn dạng động từ cho chỗ trống (7).",
+      "markup": false
+    },
+    {
+      "section": "Exercise 2 · Ngữ pháp",
+      "original": 8,
+      "prompt": "I (6. enjoy) _______ cooking too, so Mi and I usually (7. make) _______ pizza together when we (8. meet) _______ at the weekend.",
+      "options": [
+        "meets",
+        "meeting",
+        "meet",
+        "is meeting"
+      ],
+      "correct": 2,
+      "accepted": [
+        2
+      ],
+      "explain": "We + meet ở hiện tại đơn; diễn tả hoạt động thường xuyên vào cuối tuần.",
+      "vi": "Tôi cũng thích nấu ăn, nên Mi và tôi thường làm pizza cùng nhau khi gặp nhau vào cuối tuần.",
+      "notice": "",
+      "context": "Fill in each blank with the correct form of the verb. Use the present simple or present continuous.",
+      "instruction": "Chọn dạng động từ cho chỗ trống (8).",
+      "markup": false
+    },
+    {
+      "section": "Exercise 3 · Ngữ pháp",
+      "original": 1,
+      "prompt": "a lot of/ We / to prevent / garlic / eat / the flu /.",
+      "options": [
+        "We eat garlic a lot of to prevent the flu.",
+        "We eat a lot of garlic to prevent the flu.",
+        "To prevent we eat a lot of the flu garlic.",
+        "We a lot of eat garlic to prevent the flu."
+      ],
+      "correct": 1,
+      "accepted": [
+        1
+      ],
+      "explain": "Trật tự câu: chủ ngữ We + eat + a lot of garlic + to prevent the flu (cụm chỉ mục đích).",
+      "vi": "Chúng tôi ăn nhiều tỏi để phòng bệnh cúm.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn câu sắp xếp đúng từ các từ/cụm từ đã cho.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 3 · Ngữ pháp",
+      "original": 2,
+      "prompt": "do not / have much stress / in the countryside / People /.",
+      "options": [
+        "People in the countryside do not have much stress.",
+        "People do not much stress have in the countryside.",
+        "In the countryside people have not do much stress.",
+        "People in countryside do not much have stress."
+      ],
+      "correct": 0,
+      "accepted": [
+        0
+      ],
+      "explain": "People in the countryside là chủ ngữ; do not + have + much stress.",
+      "vi": "Người dân ở nông thôn không chịu nhiều căng thẳng.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn câu sắp xếp đúng từ các từ/cụm từ đã cho.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 3 · Ngữ pháp",
+      "original": 3,
+      "prompt": "your / eye drops / tired eyes / You / for / can use /.",
+      "options": [
+        "You can your tired eyes use eyedrops for.",
+        "You use can eyedrops for your tired eyes.",
+        "Your tired eyes can use you for eyedrops.",
+        "You can use eyedrops for your tired eyes."
+      ],
+      "correct": 3,
+      "accepted": [
+        3
+      ],
+      "explain": "You + can + use + eye drops (thuốc nhỏ mắt) + for + your tired eyes. Eye drops cũng có thể viết tách từ.",
+      "vi": "Bạn có thể dùng thuốc nhỏ mắt cho đôi mắt mệt mỏi của mình.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn câu sắp xếp đúng từ các từ/cụm từ đã cho.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 3 · Ngữ pháp",
+      "original": 4,
+      "prompt": "my country / Green tea / in / a popular drink / is /.",
+      "options": [
+        "Green tea a popular drink is in my country.",
+        "My country is Green tea a popular drink in.",
+        "Green tea is a popular drink in my country.",
+        "Green tea is in a popular drink my country."
+      ],
+      "correct": 2,
+      "accepted": [
+        2
+      ],
+      "explain": "Green tea + is + a popular drink + in my country.",
+      "vi": "Trà xanh là một thức uống phổ biến ở đất nước tôi.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn câu sắp xếp đúng từ các từ/cụm từ đã cho.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 3 · Ngữ pháp",
+      "original": 5,
+      "prompt": "keep you / and active / Physical activities / strong / help /.",
+      "options": [
+        "Physical activities keep help you strong and active.",
+        "Physical activities help keep you strong and active.",
+        "Help physical activities you keep strong and active.",
+        "Physical activities strong and active help you keep."
+      ],
+      "correct": 1,
+      "accepted": [
+        1
+      ],
+      "explain": "help + V nguyên mẫu; keep + O + tính từ. Strong và active là hai tính từ song song.",
+      "vi": "Các hoạt động thể chất giúp bạn khỏe mạnh và năng động.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn câu sắp xếp đúng từ các từ/cụm từ đã cho.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 4 · Ngữ pháp",
+      "original": 1,
+      "prompt": "We often (donate) _______ vegetables to a nursery school in the village.",
+      "options": [
+        "donate",
+        "donates",
+        "donated",
+        "donating"
+      ],
+      "correct": 0,
+      "accepted": [
+        0
+      ],
+      "explain": "Often chỉ thói quen; We + V nguyên mẫu (donate).",
+      "vi": "Chúng tôi thường quyên góp rau cho một trường mầm non trong làng.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn đáp án đúng để hoàn thành câu.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 4 · Ngữ pháp",
+      "original": 2,
+      "prompt": "Last summer, we (start) _______ a Paper-Notebook Exchange programme. Now we have 20 members.",
+      "options": [
+        "start",
+        "starts",
+        "starting",
+        "started"
+      ],
+      "correct": 3,
+      "accepted": [
+        3
+      ],
+      "explain": "Last summer là dấu hiệu quá khứ đơn; start là động từ có quy tắc, thêm -ed.",
+      "vi": "Mùa hè năm ngoái, chúng tôi đã bắt đầu chương trình Đổi giấy lấy vở. Bây giờ chúng tôi có 20 thành viên.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn đáp án đúng để hoàn thành câu.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 4 · Ngữ pháp",
+      "original": 3,
+      "prompt": "I (tutor) _______ a primary school student every Thursday. He really likes English now.",
+      "options": [
+        "tutors",
+        "tutored",
+        "tutor",
+        "tutoring"
+      ],
+      "correct": 2,
+      "accepted": [
+        2
+      ],
+      "explain": "Every Thursday chỉ sự việc lặp lại; I + tutor. Tutor = dạy kèm.",
+      "vi": "Tôi dạy kèm một học sinh tiểu học mỗi thứ Năm. Bây giờ cậu ấy rất thích tiếng Anh.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn đáp án đúng để hoàn thành câu.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 4 · Ngữ pháp",
+      "original": 4,
+      "prompt": "Our club members (give) _______ young people advice when they need it.",
+      "options": [
+        "gives",
+        "give",
+        "gave",
+        "giving"
+      ],
+      "correct": 1,
+      "accepted": [
+        1
+      ],
+      "explain": "Members là chủ ngữ số nhiều; câu tả hoạt động thường xuyên nên dùng give.",
+      "vi": "Các thành viên câu lạc bộ của chúng tôi đưa ra lời khuyên cho người trẻ khi họ cần.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn đáp án đúng để hoàn thành câu.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 4 · Ngữ pháp",
+      "original": 5,
+      "prompt": "I (become) _______ a member of Green School Club last year.",
+      "options": [
+        "became",
+        "become",
+        "becomes",
+        "becoming"
+      ],
+      "correct": 0,
+      "accepted": [
+        0
+      ],
+      "explain": "Last year chỉ quá khứ đơn. Become → became (bất quy tắc).",
+      "vi": "Tôi đã trở thành thành viên của Câu lạc bộ Trường học Xanh vào năm ngoái.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn đáp án đúng để hoàn thành câu.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 4 · Ngữ pháp",
+      "original": 6,
+      "prompt": "We often (write) _______ letters to children in orphanages. Last Tet holiday, we (give) _______ them banh chung.",
+      "options": [
+        "wrote; give",
+        "writes; gave",
+        "write; gives",
+        "write; gave"
+      ],
+      "correct": 3,
+      "accepted": [
+        3
+      ],
+      "explain": "Often → hiện tại đơn write; Last Tet holiday → quá khứ đơn gave (give → gave).",
+      "vi": "Chúng tôi thường viết thư cho trẻ em ở các trại trẻ mồ côi. Dịp Tết năm ngoái, chúng tôi đã tặng các em bánh chưng.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn cặp động từ theo đúng thứ tự hai chỗ trống.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 5 · Ngữ pháp",
+      "original": 1,
+      "prompt": "This camera is not as expensive _______ I thought at first.",
+      "options": [
+        "like",
+        "as",
+        "different"
+      ],
+      "correct": 1,
+      "accepted": [
+        1
+      ],
+      "explain": "not as + adjective + as = không ... bằng.",
+      "vi": "Chiếc máy ảnh này không đắt như tôi nghĩ lúc đầu.",
+      "notice": "",
+      "context": "",
+      "instruction": "Choose like, as or different.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 5 · Ngữ pháp",
+      "original": 2,
+      "prompt": "Her room is lovely. It is _______ a princess's room.",
+      "options": [
+        "like",
+        "as",
+        "different"
+      ],
+      "correct": 0,
+      "accepted": [
+        0
+      ],
+      "explain": "be like + danh từ = giống như.",
+      "vi": "Phòng của cô ấy rất đáng yêu. Nó giống phòng của một nàng công chúa.",
+      "notice": "",
+      "context": "",
+      "instruction": "Choose like, as or different.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 5 · Ngữ pháp",
+      "original": 3,
+      "prompt": "You like folk songs; I like pop music. Your taste is _______ from mine.",
+      "options": [
+        "like",
+        "as",
+        "different"
+      ],
+      "correct": 2,
+      "accepted": [
+        2
+      ],
+      "explain": "be different from = khác với.",
+      "vi": "Bạn thích dân ca; tôi thích nhạc pop. Sở thích âm nhạc của bạn khác với của tôi.",
+      "notice": "",
+      "context": "",
+      "instruction": "Choose like, as or different.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 5 · Ngữ pháp",
+      "original": 4,
+      "prompt": "My dad is not always as busy _______ my mum.",
+      "options": [
+        "like",
+        "as",
+        "different"
+      ],
+      "correct": 1,
+      "accepted": [
+        1
+      ],
+      "explain": "not as + adjective + as = không ... bằng.",
+      "vi": "Bố tôi không phải lúc nào cũng bận rộn bằng mẹ tôi.",
+      "notice": "",
+      "context": "",
+      "instruction": "Choose like, as or different.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 5 · Ngữ pháp",
+      "original": 5,
+      "prompt": "Some of us think that Spiderman 2 is not too _______ from Spiderman 1.",
+      "options": [
+        "like",
+        "as",
+        "different"
+      ],
+      "correct": 2,
+      "accepted": [
+        2
+      ],
+      "explain": "different from = khác với; not too different = không quá khác biệt.",
+      "vi": "Một số người trong chúng tôi cho rằng Người Nhện 2 không quá khác Người Nhện 1.",
+      "notice": "",
+      "context": "",
+      "instruction": "Choose like, as or different.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 6 · Ngữ pháp",
+      "original": 1,
+      "prompt": "I have _______ food for you if you want some.",
+      "options": [
+        "some",
+        "any"
+      ],
+      "correct": 0,
+      "accepted": [
+        0
+      ],
+      "explain": "Some thường dùng trong câu khẳng định với danh từ không đếm được food.",
+      "vi": "Tôi có một ít thức ăn cho bạn nếu bạn muốn.",
+      "notice": "",
+      "context": "",
+      "instruction": "Choose the correct answer.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 6 · Ngữ pháp",
+      "original": 2,
+      "prompt": "There is _______ pepper in my omlette. Too much. I don’t like it.",
+      "options": [
+        "a lot of",
+        "some"
+      ],
+      "correct": 1,
+      "accepted": [
+        1,
+        0
+      ],
+      "explain": "Đề gốc chọn some (một ít). Tuy nhiên, câu “Too much” khiến a lot of (rất nhiều) phù hợp với ngữ cảnh hơn; cả hai dùng được với danh từ không đếm được pepper.",
+      "vi": "Có quá nhiều tiêu trong món trứng tráng của tôi. Nhiều quá. Tôi không thích nó.",
+      "notice": "Đề gốc chọn B; A cũng phù hợp ngữ cảnh. Hệ thống chấp nhận cả A và B.",
+      "context": "",
+      "instruction": "Choose the correct answer.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 6 · Ngữ pháp",
+      "original": 3,
+      "prompt": "Can I have _______ sauce in my spaghetti? But not too much.",
+      "options": [
+        "some",
+        "a lot of"
+      ],
+      "correct": 0,
+      "accepted": [
+        0
+      ],
+      "explain": "Some có thể dùng trong câu hỏi xin/đề nghị một ít; But not too much = nhưng không quá nhiều.",
+      "vi": "Tôi có thể cho một ít nước sốt vào mì Ý không? Nhưng đừng quá nhiều.",
+      "notice": "Bảng đáp án gốc ghi “lots of” không khớp lựa chọn; chọn some theo ngữ cảnh.",
+      "context": "",
+      "instruction": "Choose the correct answer.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 6 · Ngữ pháp",
+      "original": 4,
+      "prompt": "I need to buy _______ oil because there isn’t _______ oil in the kitchen.",
+      "options": [
+        "some; some",
+        "some; any",
+        "any; some",
+        "any; any"
+      ],
+      "correct": 1,
+      "accepted": [
+        1
+      ],
+      "explain": "Câu khẳng định need to buy some oil; câu phủ định there isn’t any oil.",
+      "vi": "Tôi cần mua một ít dầu vì trong bếp không còn chút dầu nào.",
+      "notice": "Đáp án gốc “a lot of” không nằm trong hai cặp từ cho sẵn; dùng some; any.",
+      "context": "",
+      "instruction": "Choose the correct answer.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 6 · Ngữ pháp",
+      "original": 5,
+      "prompt": "She is a warm and friendly girl. She has _______ friends.",
+      "options": [
+        "lots of",
+        "some"
+      ],
+      "correct": 0,
+      "accepted": [
+        0,
+        1
+      ],
+      "explain": "Lots of + danh từ đếm được số nhiều (friends) = nhiều bạn bè. Some cũng đúng ngữ pháp nhưng lots of phù hợp hơn với ngữ cảnh thân thiện.",
+      "vi": "Cô ấy là một cô gái ấm áp và thân thiện. Cô ấy có rất nhiều bạn bè.",
+      "notice": "Bảng đáp án gốc ghi “some, any”, không phù hợp với một chỗ trống. Hệ thống chọn lots of; some cũng được chấp nhận.",
+      "context": "",
+      "instruction": "Choose the correct answer.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 6 · Ngữ pháp",
+      "original": 6,
+      "prompt": "I need _______ sugar for the cakes. Is there _______ sugar in the jar?",
+      "options": [
+        "some; any",
+        "any; some",
+        "any; a lot of",
+        "some; a lot of"
+      ],
+      "correct": 0,
+      "accepted": [
+        0
+      ],
+      "explain": "Câu khẳng định I need some sugar; câu hỏi trung tính Is there any sugar...?",
+      "vi": "Tôi cần một ít đường để làm bánh. Có chút đường nào trong lọ không?",
+      "notice": "",
+      "context": "",
+      "instruction": "Choose the correct answer.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 7 · Ngữ pháp",
+      "original": 1,
+      "prompt": "There are <u>six bottles</u> of juice in the fridge.",
+      "options": [
+        "How much bottles of juice are there in the fridge?",
+        "How many bottle of juice is there in the fridge?",
+        "How much juice is there six bottles in the fridge?",
+        "How many bottles of juice are there in the fridge?"
+      ],
+      "correct": 3,
+      "accepted": [
+        3
+      ],
+      "explain": "Hỏi số lượng chai (danh từ đếm được): How many + bottles of juice + are there ...?",
+      "vi": "Có bao nhiêu chai nước ép trong tủ lạnh?",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn câu hỏi How many/How much cho phần gạch chân.",
+      "markup": true
+    },
+    {
+      "section": "Exercise 7 · Ngữ pháp",
+      "original": 2,
+      "prompt": "I need <u>some</u> butter for my pancakes.",
+      "options": [
+        "How many butter do you need for your pancakes?",
+        "How much butter does you need for your pancakes?",
+        "How much butter do you need for your pancakes?",
+        "How many butters do you need for your pancakes?"
+      ],
+      "correct": 2,
+      "accepted": [
+        2
+      ],
+      "explain": "Butter không đếm được → How much. Hỏi người nói I, chuyển thành you; my thành your.",
+      "vi": "Bạn cần bao nhiêu bơ để làm bánh kếp?",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn câu hỏi How many/How much cho phần gạch chân.",
+      "markup": true
+    },
+    {
+      "section": "Exercise 7 · Ngữ pháp",
+      "original": 3,
+      "prompt": "We have <u>only one bottle</u> of fish sauce.",
+      "options": [
+        "How much bottles of fish sauce do you have?",
+        "How many bottles of fish sauce do you have?",
+        "How many bottle of fish sauce do you have?",
+        "How many bottles of fish sauce does you have?"
+      ],
+      "correct": 1,
+      "accepted": [
+        1
+      ],
+      "explain": "Hỏi số lượng chai: How many + bottles. You + do + have.",
+      "vi": "Các bạn có bao nhiêu chai nước mắm?",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn câu hỏi How many/How much cho phần gạch chân.",
+      "markup": true
+    },
+    {
+      "section": "Exercise 7 · Ngữ pháp",
+      "original": 4,
+      "prompt": "We need <u>ten chairs</u> for the party.",
+      "options": [
+        "How many chairs do you need for the party?",
+        "How much chairs do you need for the party?",
+        "How many chair do you need for the party?",
+        "How many chairs does you need for the party?"
+      ],
+      "correct": 0,
+      "accepted": [
+        0
+      ],
+      "explain": "Chairs là danh từ đếm được số nhiều → How many chairs.",
+      "vi": "Các bạn cần bao nhiêu chiếc ghế cho bữa tiệc?",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn câu hỏi How many/How much cho phần gạch chân.",
+      "markup": true
+    },
+    {
+      "section": "Exercise 7 · Ngữ pháp",
+      "original": 5,
+      "prompt": "She put <u>a lot of </u>sugar in her lemonade.",
+      "options": [
+        "How many sugar does she put in her lemonade?",
+        "How much sugar did she put in her lemonade?",
+        "How much sugars do she put in her lemonade?",
+        "How much sugar does she put in her lemonade?"
+      ],
+      "correct": 3,
+      "accepted": [
+        3,
+        1
+      ],
+      "explain": "Sugar không đếm được → How much. Đáp án gốc dùng does, nhưng động từ put với chủ ngữ she trong câu đã cho là quá khứ đơn, nên did + put chuẩn hơn.",
+      "vi": "Cô ấy đã cho bao nhiêu đường vào nước chanh của mình?",
+      "notice": "Đáp án gốc dùng does; câu hỏi đúng theo thì quá khứ là did. Hệ thống chấp nhận cả hai.",
+      "context": "",
+      "instruction": "Chọn câu hỏi How many/How much cho phần gạch chân.",
+      "markup": true
+    },
+    {
+      "section": "Exercise 8 · Ngữ pháp",
+      "original": 1,
+      "prompt": "The staff room is _______ the second floor of the building.",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "correct": 2,
+      "accepted": [
+        2
+      ],
+      "explain": "on + tầng: on the second floor = ở tầng hai.",
+      "vi": "Phòng giáo viên ở tầng hai của tòa nhà.",
+      "notice": "",
+      "context": "",
+      "instruction": "Choose the correct answer.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 8 · Ngữ pháp",
+      "original": 2,
+      "prompt": "When I saw Hoa, she was holding a pocket English dictionary _______ her hands.",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "correct": 1,
+      "accepted": [
+        1
+      ],
+      "explain": "in one’s hands = ở trong tay/cầm trên tay.",
+      "vi": "Khi tôi thấy Hoa, cô ấy đang cầm một cuốn từ điển tiếng Anh bỏ túi trong tay.",
+      "notice": "",
+      "context": "",
+      "instruction": "Choose the correct answer.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 8 · Ngữ pháp",
+      "original": 3,
+      "prompt": "Is their school _______ 32 Vo Van Kiet Avenue?",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "correct": 0,
+      "accepted": [
+        0
+      ],
+      "explain": "at + địa chỉ cụ thể có số nhà: at 32 Vo Van Kiet Avenue.",
+      "vi": "Trường của họ có ở số 32 Đại lộ Võ Văn Kiệt không?",
+      "notice": "",
+      "context": "",
+      "instruction": "Choose the correct answer.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 8 · Ngữ pháp",
+      "original": 4,
+      "prompt": "The child is sitting _______ the classroom, looking at the poster _______ the wall.",
+      "options": [
+        "at – in",
+        "in – on",
+        "on – at",
+        "on – in"
+      ],
+      "correct": 1,
+      "accepted": [
+        1
+      ],
+      "explain": "in the classroom = trong lớp học; on the wall = trên tường.",
+      "vi": "Đứa trẻ đang ngồi trong lớp học, nhìn tấm áp phích trên tường.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn cặp giới từ đúng theo thứ tự chỗ trống.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 8 · Ngữ pháp",
+      "original": 5,
+      "prompt": "Parents usually wait for their children _______ the school gate _______ 11:30 a.m.",
+      "options": [
+        "in – on",
+        "on – at",
+        "at – at",
+        "at – in"
+      ],
+      "correct": 2,
+      "accepted": [
+        2
+      ],
+      "explain": "at the school gate = tại cổng trường; at + giờ cụ thể.",
+      "vi": "Phụ huynh thường đợi con ở cổng trường lúc 11 giờ 30 sáng.",
+      "notice": "",
+      "context": "",
+      "instruction": "Chọn cặp giới từ đúng theo thứ tự chỗ trống.",
+      "markup": false
+    },
+    {
+      "section": "Exercise 8 · Ngữ pháp",
+      "original": 6,
+      "prompt": "What do you usually do _______ Tet?",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "correct": 0,
+      "accepted": [
+        0
+      ],
+      "explain": "at + dịp lễ nói chung: at Tet = vào dịp Tết.",
+      "vi": "Bạn thường làm gì vào dịp Tết?",
+      "notice": "",
+      "context": "",
+      "instruction": "Choose the correct answer.",
+      "markup": false
+    }
+  ]
+];
+const STORAGE='english7-hk1-2026-quiz-v1';
+const AUTH='english7-hk1-auth-v1';
+const $=id=>document.getElementById(id);
+const blank=()=>PARTS.map(p=>p.map(()=>null));
+let answers=blank(),part=0,positions=[0,0];
+try{
+ const saved=JSON.parse(localStorage.getItem(STORAGE)||'null');
+ if(saved && Array.isArray(saved.answers)&&saved.answers.length===2){
+  answers=PARTS.map((p,i)=>p.map((q,j)=>{
+   const v=saved.answers[i]?.[j];return Number.isInteger(v)&&v>=0&&v<q.options.length?v:null;
+  }));
+  part=saved.part===1?1:0;
+  positions=PARTS.map((p,i)=>Number.isInteger(saved.positions?.[i])?Math.max(0,Math.min(p.length-1,saved.positions[i])):0);
+ }
+}catch(e){}
+function persist(){try{localStorage.setItem(STORAGE,JSON.stringify({answers,part,positions}));}catch(e){}}
+function isCorrect(q,a){return (q.accepted||[q.correct]).includes(a);}
+function stats(i){let done=0,right=0; answers[i].forEach((a,j)=>{if(a!==null){done++;if(isCorrect(PARTS[i][j],a))right++;}});return{done,right,wrong:done-right,total:PARTS[i].length};}
+function fmt(a,b){return (a*10/b).toFixed(2).replace('.',',')+' / 10';}
+function showApp(){ $('gate').hidden=true;$('app').hidden=false;$('topScore').hidden=false;render();}
+$('loginForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ if($('password').value.trim()==='367'){
+  try{sessionStorage.setItem(AUTH,'yes');}catch(e){}
+  $('password').value='';$('loginError').hidden=true;showApp();
+ }else{$('loginError').hidden=false;$('password').select();}
+});
+$('password').addEventListener('input',()=>{$('loginError').hidden=true;});
+try{if(sessionStorage.getItem(AUTH)==='yes')showApp();}catch(e){}
+function changePart(i){part=i;persist();render();}
+function jump(i){if(i<0||i>=PARTS[part].length)return;positions[part]=i;persist();render();}
+function answer(k){
+ const i=positions[part];
+ if(answers[part][i]!==null)return;
+ answers[part][i]=k;persist();render();
+}
+function next(){if(positions[part]<PARTS[part].length-1)jump(positions[part]+1);else if(part===0){changePart(1);}}
+function prev(){if(positions[part]>0)jump(positions[part]-1);}
+$('part0').addEventListener('click',()=>changePart(0));$('part1').addEventListener('click',()=>changePart(1));
+$('next').addEventListener('click',next);$('prev').addEventListener('click',prev);
+document.addEventListener('keydown',e=>{
+ if($('app').hidden||$('reviewDialog').open||$('resetDialog').open||e.target.matches('input,textarea,select')||e.ctrlKey||e.altKey||e.metaKey)return;
+ if(e.key==='ArrowRight'){e.preventDefault();next();}
+ if(e.key==='ArrowLeft'){e.preventDefault();prev();}
+ if(/^[a-hA-H]$/.test(e.key)){let k=e.key.toUpperCase().charCodeAt(0)-65;if(k<PARTS[part][positions[part]].options.length){e.preventDefault();answer(k);}}
+ if(e.key==='Enter'&&answers[part][positions[part]]!==null&&!e.target.matches('button')){e.preventDefault();next();}
+});
+function render(){
+ const i=positions[part],q=PARTS[part][i],chosen=answers[part][i],locked=chosen!==null;
+ const s0=stats(0),s1=stats(1),s=part===0?s0:s1,allright=s0.right+s1.right,alltotal=s0.total+s1.total;
+ $('resetPart').textContent='↻ Reset phần '+(part+1);$('resetPart').disabled=s.done===0;
+ $('questionNo').textContent='Câu '+(i+1)+' / '+s.total;
+ $('sectionName').textContent=q.section+' · Câu gốc '+q.original;
+ $('instruction').textContent=q.instruction;
+ if(q.markup)$('prompt').innerHTML=q.prompt;else $('prompt').textContent=q.prompt;
+ $('context').textContent=q.context;$('context').hidden=!q.context;
+ $('prev').disabled=i===0;
+ $('next').textContent=i===s.total-1?(part===0?'Phần 2 ›':'Next ›'):'Next ›';
+ $('next').disabled=i===s.total-1&&part===1;
+ $('options').replaceChildren();
+ $('options').classList.toggle('wordbank',q.options.length>4);
+ q.options.forEach((o,j)=>{
+  const b=document.createElement('button');b.className='option';b.type='button';
+  b.setAttribute('aria-label',String.fromCharCode(65+j)+'. '+o.replace(/<\/?u>/g,''));
+  const letter=document.createElement('span');letter.className='letter';letter.textContent=String.fromCharCode(65+j);
+  const t=document.createElement('span');t.className='option-text';
+  // The only markup in source options is trusted static underlining.
+  if(q.section.startsWith('Ngữ âm'))t.innerHTML=o;else t.textContent=o;
+  b.append(letter,t);b.disabled=locked;
+  if(locked){if(isCorrect(q,j))b.classList.add('good');else if(j===chosen)b.classList.add('bad');else b.classList.add('dim');if(j===chosen)b.setAttribute('aria-pressed','true');}
+  b.addEventListener('click',()=>answer(j));$('options').append(b);
+ });
+ $('feedback').hidden=!locked;
+ if(locked){
+  const ok=isCorrect(q,chosen);
+  $('feedbackTitle').className='feedback-title '+(ok?'good':'bad');
+  $('feedbackTitle').textContent=ok?'✓ Chính xác! +1 câu đúng':'✗ Chưa chính xác — đã khóa đáp án';
+  $('correctAnswer').textContent=(q.accepted||[q.correct]).map(k=>String.fromCharCode(65+k)+'. '+q.options[k].replace(/<\/?u>/g,'')).join(' / ');
+  $('explanation').textContent=q.explain;
+  $('translationLabel').textContent=q.section.startsWith('Ngữ âm')?'Nghĩa các từ:':'Dịch cả câu:';
+  $('translation').textContent=q.vi;
+  $('notice').hidden=!q.notice;$('notice').textContent=q.notice;
+ }
+ ['part0','part1'].forEach((p,j)=>{const button=$(p);button.classList.toggle('active',j===part);button.setAttribute('aria-current',j===part?'true':'false');const x=j===0?s0:s1;$('progress'+j).textContent=x.done+'/'+x.total+' câu đã làm';});
+ $('partScore').textContent=fmt(s.right,s.total);
+ $('totalScore').textContent=fmt(allright,alltotal);
+ $('totalCount').textContent=allright+'/'+alltotal+' câu đúng';
+ $('attempted').textContent=s.done+'/'+s.total;$('correctCount').textContent=s.right;$('wrongCount').textContent=s.wrong;
+ const progress=Math.round(100*s.done/s.total);$('progressBar').style.width=progress+'%';$('progressBar').parentElement.setAttribute('aria-valuenow',progress);
+ $('overall').textContent=allright+'/'+alltotal+' đúng · '+fmt(allright,alltotal);
+ $('done').hidden=s.done!==s.total;
+ $('done').textContent='Hoàn thành phần '+(part+1)+': '+s.right+'/'+s.total+' câu đúng.';
+ const palette=$('palette');palette.replaceChildren();
+ PARTS[part].forEach((x,j)=>{
+  const n=document.createElement('button');n.type='button';n.className='num';n.textContent=j+1;n.title='Câu '+(j+1);n.setAttribute('aria-label','Câu '+(j+1)+(answers[part][j]===null?', chưa làm':isCorrect(x,answers[part][j])?', đúng':', sai'));if(answers[part][j]!==null)n.classList.add(isCorrect(x,answers[part][j])?'correct':'wrong');if(j===i){n.classList.add('current');n.setAttribute('aria-current','true');}n.addEventListener('click',()=>jump(j));palette.append(n);
+ });
+ if(palette.scrollWidth>palette.clientWidth){const el=palette.children[i];if(el)palette.scrollLeft=Math.max(0,el.offsetLeft-palette.offsetLeft-palette.clientWidth/2+el.clientWidth/2);}
+}
+const review=[
+ '<h3>I. Từ vựng</h3><ul><li>Unit 1: Hobbies – Sở thích và động từ chỉ sở thích.</li><li>Unit 2: Healthy living – Các hoạt động lành mạnh và vấn đề sức khỏe.</li><li>Unit 3: Community service – Hoạt động cộng đồng.</li><li>Unit 4: Music and arts – Âm nhạc và nghệ thuật.</li><li>Unit 5: Food and drink – Thức ăn và đồ uống.</li><li>Unit 6: A visit to a school – Trường học, cơ sở vật chất và hoạt động ở trường.</li></ul><h3>II. Ngữ âm</h3><ul><li>/ə/ và /ɜː/</li><li>/f/ và /v/</li><li>Phát âm đuôi -ed</li><li>/ʃ/ và /ʒ/</li><li>/ɒ/ và /ɔː/</li><li>/tʃ/ và /dʒ/</li></ul>',
+ '<h3>III. Ngữ pháp</h3><ol><li>Thì hiện tại đơn.</li><li>Câu đơn.</li><li>Thì quá khứ đơn.</li><li>So sánh: like, different from, (not) as…as.</li><li>some / a lot of / lots of.</li><li>Giới từ chỉ thời gian và địa điểm.</li></ol>'
+];
+$('reviewButton').addEventListener('click',()=>{$('reviewContent').innerHTML=review[part];$('reviewDialog').showModal();});
+$('closeReview').addEventListener('click',()=>$('reviewDialog').close());
+let resetTarget=0;
+$('resetPart').addEventListener('click',()=>{resetTarget=part;$('resetTitle').textContent='Reset phần '+(resetTarget+1)+'?';$('resetMessage').textContent='Toàn bộ câu trả lời và điểm của phần '+(resetTarget+1)+' sẽ bị xóa. Phần '+(2-resetTarget)+' được giữ nguyên.';$('resetDialog').showModal();});
+$('cancelReset').addEventListener('click',()=>$('resetDialog').close());
+$('confirmReset').addEventListener('click',()=>{answers[resetTarget]=PARTS[resetTarget].map(()=>null);positions[resetTarget]=0;part=resetTarget;persist();$('resetDialog').close();render();});
+</script>
+</body>
+</html>
